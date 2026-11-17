@@ -1,0 +1,2 @@
+estimate,clustered_se,clustered_ci_low,clustered_ci_high,mean_reassigned,sd_reassigned,randomization_p,randomization_ci_low,randomization_ci_high
+-0.0391223421824283,0.0126295781414814,-0.0638872532346522,-0.0143574311302044,-0.000717993367089296,0.0131240485112132,0.000999000999000999,-0.065,-0.0135
