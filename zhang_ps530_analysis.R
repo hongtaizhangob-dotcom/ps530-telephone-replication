@@ -263,7 +263,7 @@ rand <- rbind(data.table(scheme = "clustered",
 fwrite(rand, file.path(out_dir, "table_randomization.csv"))
 print(rand)
 
-# (b) placebo cutovers in cities that never converted ----
+# (b) placebo cutovers in city-years without a cutover in the next decade ----
 # true effect = 0; in top size groups use half the controls so draws vary
 pl <- d[cut == 0]
 pl_units <- units[cut == 0]
